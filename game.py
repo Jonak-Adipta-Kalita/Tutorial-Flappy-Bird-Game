@@ -93,7 +93,7 @@ def mainGame():
             pipeMidPos = pipe['x'] + GAME_SPRITES['pipe'][0].get_width()/2
             if pipeMidPos<= playerMidPos < pipeMidPos +4:
                 score +=1
-                print(f"Your score is {score}") 
+                print(f"Score added +1!! Now your score is {score}") 
                 GAME_SOUNDS['point'].play()
 
 
